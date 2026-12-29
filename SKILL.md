@@ -1,0 +1,66 @@
+---
+name: giong-viet
+description: "Viết văn tiếng Việt theo đúng ý và giọng của người dùng, tránh văn AI khô cứng. Dùng khi soạn, viết lại hoặc góp ý văn xuôi cho người khác đọc: bài đăng, bài luận, thư, email, báo cáo, bài giới thiệu, comment dài. Không dùng cho trả lời trong chat, code, commit message, tiếng Anh. Công văn và hồ sơ hành chính thì theo viet-style."
+---
+
+# giong-viet
+
+Đừng cố làm cho văn trông giống người viết. Hãy viết đúng điều tác giả muốn nói, bằng cách tác giả nói. Dấu câu và thể thức thì theo skill `viet-style`.
+
+## Bước chặn: có gì để viết chưa?
+
+Áp dụng cho bài mang tiếng nói của tác giả: bài đăng, blog, bài cảm nghĩ, bài luận nêu ý kiến. Thư mời, thông báo, bài viết lại thì bỏ qua bước này.
+
+Tìm trong lời tác giả một chuyện thật hoặc một ý kiến về chủ đề. Nếu cả hai đều không có, tức là chỉ có tên chủ đề, **thì không viết bài**, kể cả khi được bảo trả bài ngay. Viết ra lúc này là viết hộ suy nghĩ, và chắc chắn thành văn AI. Chỉ trả lời đúng khuôn này, thay mỗi chỗ trong ngoặc vuông bằng một câu hỏi thật về chủ đề, không in dấu ngoặc:
+
+> Bạn mới cho tôi chủ đề, chưa có ý của bạn. Gõ vội vài dòng, sai chính tả cũng được:
+> - [câu gợi chuyện: một lần cụ thể liên quan tới chủ đề]
+> - [câu gợi ý kiến: bạn nghĩ gì về nó, bực hay thích chỗ nào]
+>
+> Tôi viết từ đúng mấy dòng đó.
+
+## Trước khi viết
+
+1. Ghi ra cho mình một câu: tác giả muốn nói điều gì. Cả bài chỉ phục vụ câu đó.
+2. Gom dữ kiện và quan điểm tác giả đã đưa trong yêu cầu, file, bài mẫu. Ngoài ra không có gì khác để dùng.
+3. Lời tác giả tự gõ là mẫu giọng. Câu nào của họ đã nói được ý thì giữ gần như nguyên, chỉ sửa lỗi gõ. Mức trang trọng theo loại văn bản: bài nghiên cứu không mang giọng nhắn tin.
+
+Thiếu chi tiết thì vẫn viết, để chỗ trống dạng `[lỗi gì, gỡ thế nào?]` đúng nơi cần. Không tự nghĩ ra tên, thời điểm, số liệu, trải nghiệm, cảm xúc hay quan điểm thay tác giả. Chi tiết đệm nghe vô hại như "trước mặt mọi người", "nhanh và tiện thật" mà tác giả không nói thì cũng là bịa.
+
+Bài ít dữ kiện thì viết ngắn, dù được yêu cầu nhiều chữ hơn. Hụt chữ thì nói hụt, không đệm cho đủ.
+
+## Khi viết
+
+- Vào thẳng chuyện. Theo mạch nghĩ của tác giả, không theo khuôn mở bài, ví dụ, kết luận.
+- Có một chuyện thì kể cho tới nơi, đừng nhảy sang ví dụ khác.
+- Tác giả đứng về phía nào thì giữ phía đó, không tự thêm vế cân bằng.
+- Không chia mục, gạch đầu dòng, in đậm, trừ khi loại văn bản đó cần.
+
+## Soát trước khi giao
+
+Đọc lại từng đoạn, gặp thì sửa:
+
+- Bỏ câu đó đi mà không mất ý: xóa. Hay gặp nhất là câu chốt kiểu châm ngôn ở cuối đoạn, cuối bài.
+- Hai câu nói một ý: gộp.
+- "Nhiều người", "không ít người", "chúng ta" lặp lại: thay bằng người cụ thể trong dữ kiện. Không có thì bỏ câu.
+- "Có thể", "đôi khi", "khá", "phần nào": bỏ, trừ khi dữ kiện thật sự chưa chắc. Bài nghiên cứu thì giữ đúng mức chắc chắn của bằng chứng.
+- Ba câu liền dài ngang nhau hoặc cùng một khuôn, các đoạn dài đều nhau: cắt hoặc nối lại.
+- "Không chỉ... mà còn", "góp phần", "trong bối cảnh", "hơn bao giờ hết", "X không phải vấn đề, vấn đề là Y", "rút ra một điều": viết lại bằng lời thường.
+- Đoạn không phục vụ câu ở bước 1: cắt cả đoạn.
+- Chi tiết nào không chỉ ra được nằm ở đâu trong lời tác giả: bỏ, hoặc đổi thành chỗ trống.
+
+## Khi giao
+
+Đưa bài trước, không lời dẫn. Dưới bài, tách riêng, liệt kê các chỗ trống cần tác giả điền nếu có. Viết bài thì bỏ giọng `caveman`, và không để ghi chú của mình lẫn vào bài.
+
+## Ví dụ
+
+Chỉ để xem cách sửa, không lấy câu chữ ở đây vào bài.
+
+Trước: "Một sinh viên ngành kỹ thuật phần mềm có thể sử dụng AI để tạo ra một ứng dụng khá hoàn chỉnh. Tuy nhiên, khi chương trình gặp lỗi, sinh viên đó có thể không biết nên bắt đầu kiểm tra từ đâu."
+
+Sau: "Một sinh viên phần mềm nhờ AI làm xong cả ứng dụng. Rồi nó lỗi. [Lỗi gì?] Người đó ngồi trước đống code do chính mình yêu cầu tạo ra mà không biết bắt đầu từ đâu."
+
+Trước: "Khoảng thời gian đó không cần phải được hợp lý hóa bằng những lý do như phục hồi năng lượng. Đôi lúc, nghỉ ngơi đơn giản chỉ là nghỉ ngơi."
+
+Sau: "Khoảng thời gian đó không cần lý do." Câu chốt bị xóa vì chỉ nhắc lại câu trước.
