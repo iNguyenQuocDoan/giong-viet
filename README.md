@@ -18,15 +18,36 @@ Dấu câu và thể thức do skill [viet-style](https://github.com/sefxvn16/vi
 
 Nhờ viết như bình thường, skill tự nạp. Gõ vội vài dòng như đang kể cho bạn bè, sai chính tả cũng được:
 
-> viết bài đăng fb: tuần trước demo đồ án app đứng, lỗi null, code đó AI viết, ngồi đọc 2 tiếng mới hiểu. vẫn dùng AI nhưng cái gì đem nộp thì phải đọc hết
+> viết bài đăng fb: tuần trước demo đồ án app đứng, lỗi null chỗ load danh sách, code đó AI viết, ngồi đọc 2 tiếng mới hiểu. vẫn dùng AI nhưng cái gì đem nộp thì phải đọc hết
 
 Nếu bạn chỉ đưa chủ đề, skill chưa viết ngay mà xin bạn một chuyện thật hoặc một ý kiến. Thiếu chi tiết thì nó để `[chỗ trống]` cho bạn điền. Ít dữ kiện thì bài ngắn, không đệm cho đủ chữ.
+
+Từ mấy dòng trên, skill viết:
+
+> Tuần trước demo đồ án, app đứng ngay chỗ load danh sách, lỗi null.
+>
+> Đoạn đó AI viết, mình ngồi đọc hai tiếng mới hiểu nó chạy kiểu gì.
+>
+> Vẫn dùng AI, nhưng cái gì đem nộp thì phải đọc hết.
 
 ## Hạn chế
 
 - Đôi khi vẫn thêm chi tiết bạn không đưa. Đọc lại trước khi đăng.
 - Chưa thử với bài học thuật dài.
 - Không bảo đảm qua được công cụ dò AI.
+
+## Phát triển
+
+Sửa luật trong `SKILL.md` rồi chạy bộ đề thử, cần Node 20.11 trở lên và Claude Code đã đăng nhập:
+
+```bash
+node test.mjs          # mặc định dùng sonnet
+node test.mjs opus
+```
+
+Máy chỉ bắt được lỗi rõ ràng, nên vẫn phải đọc các bài in ra.
+
+Vài luật (xưng hô, văn dịch, câu vụn, sửa nhẹ bài tự viết) học từ [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi). Skill đó rộng hơn, có cả slide, tin nhắn và công cụ quét.
 
 ## Giấy phép
 
