@@ -42,9 +42,19 @@ Từ mấy dòng trên, skill viết:
 >
 > Vẫn dùng AI, nhưng cái gì đem nộp thì phải đọc hết.
 
+### Lưu giọng của bạn
+
+Dán một đoạn bạn tự viết vào file ghi chú chung của công cụ (`~/.claude/CLAUDE.md` với Claude Code, `~/.codex/AGENTS.md` với Codex) thì khỏi phải đưa lại mỗi lần:
+
+```
+Mẫu giọng viết của tôi, dùng khi viết bài đứng tên tôi: "Bữa trước dẫn thằng Bi ra Đầm Sen, tui mua hai ly nước mía, ngồi ghế đá dòm nó chạy. Mệt mà vui."
+```
+
+Skill chỉ học cách nói trong đoạn mẫu, không lấy chuyện trong đó sang bài mới.
+
 ## Hạn chế
 
-- Đôi khi vẫn thêm chi tiết bạn không đưa. Đọc lại trước khi đăng.
+- Đôi khi vẫn thêm chi tiết bạn không đưa, như "quạt vẫn chạy" thành "quạt vẫn chạy ro ro". Đọc lại trước khi đăng.
 - Trên Codex, chỉ đưa chủ đề kèm câu "trả bài luôn" thì nó vẫn viết và tự bịa chuyện. Bỏ câu đó đi thì nó hỏi lại đúng.
 - Chưa thử với bài học thuật dài.
 - Không bảo đảm qua được công cụ dò AI.
@@ -56,9 +66,14 @@ Sửa luật trong `SKILL.md` rồi chạy bộ đề thử, cần Node 20.11 tr
 ```bash
 node test.mjs          # mặc định dùng sonnet
 node test.mjs opus
+node test.mjs sonnet none   # không cài skill, để so
 ```
 
 Máy chỉ bắt được lỗi rõ ràng, nên vẫn phải đọc các bài in ra.
+
+## Tham khảo
+
+Luật giữ nguyên tin nhắn thân mật và luật đưa lời xin lên đầu thư học từ [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi) (MIT), viết lại bằng lời của skill này.
 
 ## Giấy phép
 
