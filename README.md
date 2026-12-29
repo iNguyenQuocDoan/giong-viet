@@ -1,8 +1,10 @@
-# giong-viet
+# giong-viet: skill viết tiếng Việt tự nhiên cho Claude Code
 
-Skill cho Claude Code, dùng khi nhờ viết văn tiếng Việt: bài đăng, bài luận, thư, email, báo cáo.
+Skill giúp Claude viết tiếng Việt theo ý và giọng của bạn, bớt giọng văn AI khô cứng. Dùng cho bài đăng, bài luận, thư, email, báo cáo.
 
-Skill không cố làm cho văn trông giống người viết. Nó viết từ chuyện và ý kiến bạn đưa, giữ cách nói của bạn, rồi soát lại để cắt câu thừa.
+*A Claude Code skill for natural Vietnamese writing. It works from your own ideas and voice instead of humanizing generic AI text.*
+
+Skill không cố làm cho văn trông giống người viết. Nó viết từ chuyện và ý kiến bạn đưa, giữ cách nói của bạn, rồi soát lại để cắt câu thừa. Toàn bộ luật nằm trong một file [SKILL.md](SKILL.md) ngắn, dễ đọc và dễ sửa.
 
 ## Cài đặt
 
@@ -10,7 +12,7 @@ Skill không cố làm cho văn trông giống người viết. Nó viết từ 
 git clone https://github.com/iNguyenQuocDoan/giong-viet ~/.claude/skills/giong-viet
 ```
 
-Dấu câu và thể thức do skill [viet-style](https://github.com/sefxvn16/viet-style) lo, nên cài thêm skill đó.
+Dấu câu và thể thức do skill [viet-style](https://github.com/sefxvn16/viet-style) lo, nên cài thêm skill đó. viet-style có giấy phép riêng (CC BY-NC 4.0).
 
 ## Cách dùng
 
@@ -18,10 +20,14 @@ Nhờ viết như bình thường, skill tự nạp. Gõ vội vài dòng như �
 
 > viết bài đăng fb: tuần trước demo đồ án app đứng, lỗi null, code đó AI viết, ngồi đọc 2 tiếng mới hiểu. vẫn dùng AI nhưng cái gì đem nộp thì phải đọc hết
 
-Nếu bạn chỉ đưa chủ đề, skill chưa viết ngay mà xin bạn một chuyện thật hoặc một ý kiến. Thiếu chi tiết thì nó để `[chỗ trống]` cho bạn điền.
+Nếu bạn chỉ đưa chủ đề, skill chưa viết ngay mà xin bạn một chuyện thật hoặc một ý kiến. Thiếu chi tiết thì nó để `[chỗ trống]` cho bạn điền. Ít dữ kiện thì bài ngắn, không đệm cho đủ chữ.
 
 ## Hạn chế
 
 - Đôi khi vẫn thêm chi tiết bạn không đưa. Đọc lại trước khi đăng.
 - Chưa thử với bài học thuật dài.
 - Không bảo đảm qua được công cụ dò AI.
+
+## Giấy phép
+
+[MIT](LICENSE)

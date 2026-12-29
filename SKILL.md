@@ -57,10 +57,10 @@ Bài ít dữ kiện thì viết ngắn, dù được yêu cầu nhiều chữ h
 
 Chỉ để xem cách sửa, không lấy câu chữ ở đây vào bài.
 
-Trước: "Một sinh viên ngành kỹ thuật phần mềm có thể sử dụng AI để tạo ra một ứng dụng khá hoàn chỉnh. Tuy nhiên, khi chương trình gặp lỗi, sinh viên đó có thể không biết nên bắt đầu kiểm tra từ đâu."
+Trước: "Một nhân viên mới có thể dùng AI để soạn báo cáo khá nhanh chóng. Tuy nhiên, khi được hỏi về số liệu, nhân viên đó có thể không biết chúng đến từ đâu."
 
-Sau: "Một sinh viên phần mềm nhờ AI làm xong cả ứng dụng. Rồi nó lỗi. [Lỗi gì?] Người đó ngồi trước đống code do chính mình yêu cầu tạo ra mà không biết bắt đầu từ đâu."
+Sau: "Nhân viên mới nhờ AI soạn xong báo cáo. Rồi có người hỏi một con số. [Số nào?] Người đó không biết nó lấy ở đâu ra."
 
-Trước: "Khoảng thời gian đó không cần phải được hợp lý hóa bằng những lý do như phục hồi năng lượng. Đôi lúc, nghỉ ngơi đơn giản chỉ là nghỉ ngơi."
+Trước: "Chạy bộ buổi sáng không cần phải gắn với những mục tiêu như cự ly hay thành tích. Đôi khi, chạy đơn giản chỉ là chạy."
 
-Sau: "Khoảng thời gian đó không cần lý do." Câu chốt bị xóa vì chỉ nhắc lại câu trước.
+Sau: "Chạy bộ buổi sáng không cần mục tiêu." Câu chốt bị xóa vì chỉ nhắc lại câu trước.
