@@ -47,8 +47,6 @@ node test.mjs opus
 
 Máy chỉ bắt được lỗi rõ ràng, nên vẫn phải đọc các bài in ra.
 
-Vài luật (xưng hô, văn dịch, câu vụn, sửa nhẹ bài tự viết) học từ [viet-nhu-nguoi](https://github.com/anhnx000/viet-nhu-nguoi). Skill đó rộng hơn, có cả slide, tin nhắn và công cụ quét.
-
 ## Giấy phép
 
 [MIT](LICENSE)
