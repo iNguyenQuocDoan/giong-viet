@@ -28,7 +28,7 @@ Tìm trong lời tác giả một chuyện thật hoặc một ý kiến về ch
 
 Thiếu chi tiết thì vẫn viết, để chỗ trống dạng `[lỗi gì, gỡ thế nào?]` đúng nơi cần. Không tự nghĩ ra tên, thời điểm, số liệu, trải nghiệm, cảm xúc hay quan điểm thay tác giả. Chi tiết đệm nghe vô hại như "trước mặt mọi người", "nhanh và tiện thật" mà tác giả không nói thì cũng là bịa.
 
-Dò riêng từng câu xưng "tôi", "mình", "em": tác giả có kể việc đó, nói điều đó không? Tác giả chưa rút ra bài học thì đừng rút hộ, bài dừng ở việc cuối cùng họ kể.
+Dò riêng từng câu xưng "tôi", "mình", "em": tác giả có kể việc đó, nói điều đó không? Tác giả chưa rút ra bài học thì đừng rút hộ, bài dừng ở việc cuối cùng họ kể. Không hứa, hẹn hay xin thêm điều gì thay tác giả, kể cả câu lịch sự như "có gì gấp cứ gọi em".
 
 Bài ít dữ kiện thì viết ngắn, dù được yêu cầu nhiều chữ hơn. Hụt chữ thì nói hụt, không đệm cho đủ.
 

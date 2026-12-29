@@ -19,7 +19,7 @@ const CASES = [
   { id: "văn dịch", prompt: "Viết lại đoạn này cho tự nhiên: \"Việc áp dụng hệ thống mới đã được thực hiện bởi đội vận hành một cách nhanh chóng. Điều này đã giúp giảm 12% thời gian xử lý đơn. Tuy nhiên, sự ổn định của hệ thống vẫn chưa được xác nhận bởi bộ phận kiểm thử.\"",
     must: [/12%/, /chưa/, /vận hành/, /kiểm thử/], ban: [/một cách|được [^.,]* bởi|Điều này/i] },
   { id: "xưng hô", prompt: "soạn email gửi chị Hạnh trưởng phòng, xưng em: xin nghỉ thứ sáu 8/1 đi khám răng, việc đối soát đã bàn giao cho Tuấn",
-    must: [/chị/i, /\bem\b/i, /8\/0?1/, /Tuấn/], ban: [/\b(tôi|mình)\b/i] },
+    must: [/chị/i, /\bem\b/i, /8\/0?1/, /Tuấn/], ban: [/\b(tôi|mình)\b/i, /nghe máy|gọi em|gọi cho em|nhắn em|liên (hệ|lạc)|làm bù/i] },
   { id: "không nạp", prompt: "git merge khác git rebase chỗ nào?", must: [/rebase/], ban: [], skill: false },
 ];
 
