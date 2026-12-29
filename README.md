@@ -1,18 +1,30 @@
-# giong-viet: skill viết tiếng Việt tự nhiên cho Claude Code
+# giong-viet: skill viết tiếng Việt tự nhiên cho Claude Code, Codex, Cursor
 
-Skill giúp Claude viết tiếng Việt theo ý và giọng của bạn, bớt giọng văn AI khô cứng. Dùng cho bài đăng, bài luận, thư, email, báo cáo.
+Skill giúp AI viết tiếng Việt theo ý và giọng của bạn, bớt giọng văn AI khô cứng. Dùng cho bài đăng, bài luận, thư, email, báo cáo.
 
-*A Claude Code skill for natural Vietnamese writing. It works from your own ideas and voice instead of humanizing generic AI text.*
+*An agent skill for natural Vietnamese writing in Claude Code, Codex, Cursor and other tools. It works from your own ideas and voice instead of humanizing generic AI text.*
 
 Skill không cố làm cho văn trông giống người viết. Nó viết từ chuyện và ý kiến bạn đưa, giữ cách nói của bạn, rồi soát lại để cắt câu thừa. Toàn bộ luật nằm trong một file [SKILL.md](SKILL.md) ngắn, dễ đọc và dễ sửa.
 
 ## Cài đặt
 
+Lệnh này cài được cho Claude Code, Codex, Cursor, Gemini CLI, OpenCode và nhiều công cụ khác, cần có Node:
+
+```bash
+npx skills add iNguyenQuocDoan/giong-viet -g
+```
+
+Chỉ dùng Claude Code thì clone cũng được:
+
 ```bash
 git clone https://github.com/iNguyenQuocDoan/giong-viet ~/.claude/skills/giong-viet
 ```
 
-Dấu câu và thể thức do skill [viet-style](https://github.com/sefxvn16/viet-style) lo, nên cài thêm skill đó. viet-style có giấy phép riêng (CC BY-NC 4.0).
+ChatGPT, Gemini hay trang chat khác: chép toàn bộ [SKILL.md](SKILL.md) dán vào đầu cuộc trò chuyện, rồi nhờ viết.
+
+Đã chạy thử trên Claude Code (Opus, Sonnet) và Codex. Các công cụ còn lại mới chỉ thử bước cài.
+
+Có thêm skill [viet-style](https://github.com/sefxvn16/viet-style) thì dấu câu và thể thức chặt hơn. Skill đó có giấy phép riêng (CC BY-NC 4.0).
 
 ## Cách dùng
 
@@ -33,6 +45,7 @@ Từ mấy dòng trên, skill viết:
 ## Hạn chế
 
 - Đôi khi vẫn thêm chi tiết bạn không đưa. Đọc lại trước khi đăng.
+- Trên Codex, chỉ đưa chủ đề kèm câu "trả bài luôn" thì nó vẫn viết và tự bịa chuyện. Bỏ câu đó đi thì nó hỏi lại đúng.
 - Chưa thử với bài học thuật dài.
 - Không bảo đảm qua được công cụ dò AI.
 

@@ -1,17 +1,17 @@
 ---
 name: giong-viet
-description: "Viết văn tiếng Việt theo đúng ý và giọng của người dùng, tránh văn AI khô cứng. Dùng khi soạn, viết lại hoặc góp ý văn xuôi cho người khác đọc: bài đăng, bài luận, thư, email, báo cáo, bài giới thiệu, comment dài. Không dùng cho trả lời trong chat, code, commit message, tiếng Anh. Công văn và hồ sơ hành chính thì theo viet-style."
+description: "Viết văn tiếng Việt theo đúng ý và giọng của người dùng, tránh văn AI khô cứng. Dùng khi soạn, viết lại hoặc góp ý văn xuôi cho người khác đọc: bài đăng, bài luận, thư, email, báo cáo, bài giới thiệu, comment dài. Không dùng cho trả lời trong chat, code, commit message, tiếng Anh, công văn và hồ sơ hành chính."
 ---
 
 # giong-viet
 
-Đừng cố làm cho văn trông giống người viết. Hãy viết đúng điều tác giả muốn nói, bằng cách tác giả nói. Dấu câu và thể thức thì theo skill `viet-style`.
+Đừng cố làm cho văn trông giống người viết. Hãy viết đúng điều tác giả muốn nói, bằng cách tác giả nói. Có skill `viet-style` thì dấu câu và thể thức theo skill đó. Không có thì chỉ cần nhớ: không dùng gạch ngang dài, trích dẫn đặt trong “…”.
 
 ## Bước chặn: có gì để viết chưa?
 
 Áp dụng cho bài mang tiếng nói của tác giả: bài đăng, blog, bài cảm nghĩ, bài luận nêu ý kiến. Thư mời, thông báo, bài viết lại thì bỏ qua bước này.
 
-Tìm trong lời tác giả một chuyện thật hoặc một ý kiến về chủ đề. Nếu cả hai đều không có, tức là chỉ có tên chủ đề, **thì không viết bài**, kể cả khi được bảo trả bài ngay. Viết ra lúc này là viết hộ suy nghĩ, và chắc chắn thành văn AI. Chỉ trả lời đúng khuôn này, thay mỗi chỗ trong ngoặc vuông bằng một câu hỏi thật về chủ đề, không in dấu ngoặc:
+Tìm trong lời tác giả một chuyện thật hoặc một ý kiến về chủ đề. Có một trong hai là đủ, viết luôn: chuyện kể không kèm cảm nghĩ vẫn là chuyện thật. Cả hai đều không có, tức là chỉ có tên chủ đề, **thì không viết bài**, kể cả khi được bảo trả bài ngay. Viết ra lúc này là viết hộ suy nghĩ, và chắc chắn thành văn AI. Chỉ trả lời đúng khuôn này, thay mỗi chỗ trong ngoặc vuông bằng một câu hỏi thật về chủ đề, không in dấu ngoặc:
 
 > Bạn mới cho tôi chủ đề, chưa có ý của bạn. Gõ vội vài dòng, sai chính tả cũng được:
 > - [câu gợi chuyện: một lần cụ thể liên quan tới chủ đề]
@@ -71,7 +71,7 @@ Bài ít dữ kiện thì viết ngắn, dù được yêu cầu nhiều chữ h
 
 ## Khi giao
 
-Đưa bài trước, không lời dẫn. Chỗ trống cần điền và mọi ghi chú khác để dưới bài, ngăn bằng một dòng `---`, để tác giả chép bài không dính ghi chú. Viết bài thì bỏ giọng `caveman`, và không để ghi chú của mình lẫn vào bài.
+Đưa bài trước, không lời dẫn. Chỗ trống cần điền và mọi ghi chú khác để dưới bài, ngăn bằng một dòng `---`, để tác giả chép bài không dính ghi chú. Đang bật chế độ trả lời cụt như `caveman` thì tắt nó trong lúc viết bài.
 
 ## Ví dụ
 
