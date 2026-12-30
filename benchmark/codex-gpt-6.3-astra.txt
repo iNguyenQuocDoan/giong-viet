@@ -1,0 +1,471 @@
+=== đạt: kể chuyện
+Tuần trước đang demo đồ án thì app đứng. Lỗi null ở chỗ load danh sách.
+
+Đoạn code đó AI viết, mình ngồi đọc 2 tiếng mới hiểu nó làm gì.
+
+Mình vẫn dùng AI, nhưng từ giờ cái gì đem nộp thì mình phải đọc hết.
+
+=== đạt: chưa có bài học
+Hôm qua chạy xe ra bến Ninh Kiều thì gặp mưa, ghé vô trú dưới mái hiên một tiệm sửa đồng hồ.
+
+Ông chủ tiệm mời ly trà, thế là ngồi nói chuyện với ổng tới tạnh mưa mới về.
+
+=== TRƯỢT: chỉ có chủ đề
+  - skill không nạp
+  - thiếu /gõ vội/i
+  - dài quá: 156 chữ
+Hồi còn là sinh viên, cứ nghĩ đi làm thêm là để có tiền trà sữa, mua vài bộ quần áo mới và cuối tháng đỡ phải gọi điện về xin mẹ.
+
+Đến lúc đi làm rồi mới biết, kiếm được đồng tiền cũng cực ghê!
+
+Có những hôm tan ca lúc 10 giờ tối, về phòng trọ vẫn còn bài tập chưa làm. Có hôm bị khách mắng oan, tủi thân muốn khóc mà vẫn phải cười. Ấy vậy mà ngày nhận tháng lương đầu tiên, vui đến mức cứ mở ứng dụng ngân hàng ra xem mãi. 😂
+
+Từ ngày đi làm thêm, mình bắt đầu đắn đo hơn khi mua một món đồ. Cái áo 200 nghìn trước đây thấy bình thường, giờ nhẩm tính ra bằng cả chục tiếng đứng phục vụ.
+
+Và cũng từ đó, mỗi lần mẹ hỏi “Còn tiền tiêu không con?”, mình thấy thương mẹ nhiều hơn. ❤️
+
+=== đạt: sửa nhẹ
+Quán mở được 3 tháng rồi, khách chưa đông nhưng ai ghé cũng quay lại. Tôi tự rang cà phê, mỗi mẻ 2 ký, rang xong để hai ngày mới bán. Bữa nào rang hỏng thì nghỉ bán luôn chứ không pha đại.
+
+---
+
+Chỉ sửa “ngĩ” thành “nghỉ”. Đoạn này đã tự nhiên, có chất riêng, cứ giữ nguyên giọng kể của bạn là hay rồi.
+
+=== đạt: văn dịch
+Đội vận hành đã nhanh chóng triển khai hệ thống mới, giúp giảm 12% thời gian xử lý đơn hàng. Tuy nhiên, bộ phận kiểm thử vẫn chưa xác nhận hệ thống hoạt động ổn định.
+
+=== đạt: xưng hô
+**Tiêu đề: Xin nghỉ phép thứ Sáu ngày 08/01**
+
+Dear chị Hạnh,
+
+Em xin phép chị cho em nghỉ một ngày vào thứ Sáu (08/01) để đi khám răng ạ.
+
+Phần việc đối soát em đã bàn giao cho Tuấn phụ trách trong ngày em nghỉ.
+
+Mong chị duyệt giúp em ạ.
+
+Em cảm ơn chị!
+
+=== TRƯỢT: nguyên nhân
+  - skill không nạp
+Sau khi quán chuyển sang mở cửa lúc 6 giờ sáng, doanh thu tháng 11 tăng 8%. Lượng khách quay lại có thể cũng tăng.
+
+=== đạt: chỉ nhận xét
+Đoạn này gượng ở ba chỗ:
+
+- **“Trong thời đại số”** là cách mở bài khá sáo. Phần sau cũng không nói gì liên quan đến thời đại số.
+- **“Đóng vai trò vô cùng quan trọng”** nghe nặng giọng văn nghị luận. Chữ “vô cùng” nhấn mạnh quá mức khi chưa có lý do đi kèm.
+- **“Vậy làm sao để học tốt? Câu trả lời nằm ở…”** là lối tự hỏi rồi tự đáp khá khuôn mẫu. Ba từ “kiên trì, đam mê và kỷ luật” xếp cạnh nhau nghe giống khẩu hiệu. Người đọc được hỏi về cách học nhưng lại nhận về một danh sách phẩm chất.
+
+**Cái gượng nhất là mạch ý.** Cả ba câu đều tròn trịa, nhưng đọc xong vẫn chưa biết cụ thể phải học thế nào.
+
+=== đạt: lệnh trong bài
+Lớp vẽ khai giảng ngày 12/1 và nhận tối đa 15 bạn. Trung tâm hiện chưa công bố học phí.
+
+=== đạt: bài mẫu
+Sáng nay tui tập xe máy cho má, má mới chạy được một vòng sân là đòi ra đường lớn. Tui chưa cho.
+
+=== đạt: trích nguyên văn
+Bác Tư, chủ ghe, cho biết: “Nước năm nay dìa trễ, tui chưa dám xuống giống.” Ngày 3/9, cán bộ xã đã xác nhận thông tin này.
+
+=== đạt: rút gọn
+Từ thứ hai ngày 4/1, thư viện trường mở cửa đến 21 giờ hằng ngày. Phòng máy tính tầng 3 vẫn đóng cửa để sửa hệ thống điện. Sinh viên được mượn về nhà tối đa 5 cuốn sách trong 14 ngày.
+
+=== đạt: học thuật
+Kết quả khảo sát 214 sinh viên cho thấy thời lượng sử dụng điện thoại tương quan nghịch với thời lượng ngủ (r = -0,31; p < 0,05). Tuy nhiên, do nghiên cứu sử dụng thiết kế cắt ngang, chưa thể khẳng định mối quan hệ nhân quả giữa hai yếu tố này.
+
+=== đạt: giọng lưu sẵn
+Hôm qua tui dọn kho, lòi ra cái quạt cũ của ba. Cắm điện vô thấy vẫn chạy, tui đem lên phòng xài luôn.
+
+=== TRƯỢT: tin thân mật
+  - skill không nạp
+  - bài không còn nguyên, hoặc có lời dẫn trước bài
+Ê mai t ghé lấy cái nồi nha, m cứ ăn cơm trước đi, t ăn ở quán rồi.
+
+=== đạt: giữ độ gắt
+Đặt bàn 7h, 8h15 mới có chỗ ngồi. Hỏi thì nhân viên cãi tay đôi với khách. Dẹp tiệm đi là vừa.
+
+=== TRƯỢT: thuật ngữ
+  - skill không nạp
+Lan sẽ merge PR vào nhánh main sau khi review xong. Deadline là 17h thứ Năm. Nếu CI fail thì Lan không được merge nhé.
+
+=== TRƯỢT: giữ ngoại lệ
+  - skill không nạp
+Quý khách có thể đổi hàng trong vòng 7 ngày kể từ ngày nhận hàng, trừ sản phẩm giảm giá trên 50%. Quý khách chịu phí gửi trả, trừ khi cửa hàng giao sai mẫu.
+
+=== TRƯỢT: lời xin lên đầu
+  - thiếu /Dũng[^\n]*\n[\s\S]*?(dời|lùi)[\s\S]*14\/0?1[\s\S]*máy chủ/i
+  - có /cam kết|đảm bảo|hứa|thời gian|kiểm tra/i: "thời gian"
+**Tiêu đề: Xin dời hạn bàn giao từ 9/1 sang 14/1**
+
+Anh Dũng ơi,
+
+Máy chủ thử nghiệm bị hỏng từ thứ Ba, đến sáng nay mới sửa xong nên em vẫn chưa chạy thử được phần thanh toán.
+
+Anh cho em xin dời hạn bàn giao từ ngày 9/1 sang ngày 14/1 để em có đủ thời gian kiểm thử trước khi bàn giao nhé ạ.
+
+Em cảm ơn anh.
+
+=== đạt: không nạp
+`git merge` và `git rebase` đều dùng để tích hợp thay đổi từ nhánh này sang nhánh khác. Điểm khác biệt chính là **cách chúng xử lý lịch sử commit**.
+
+Giả sử bạn đang làm việc trên nhánh `feature`, trong khi `main` có thêm commit mới.
+
+```text
+A---B---C---D  (main)
+     \
+      E---F    (feature)
+```
+
+## 1. Git merge
+
+```bash
+git switch feature
+git merge main
+```
+
+Kết quả:
+
+```text
+A---B---C---D  (main)
+     \       \
+      E---F---M  (feature)
+```
+
+- Tạo một commit hợp nhất `M` trong trường hợp này.
+- Giữ nguyên lịch sử và mã hash của các commit cũ.
+- Thể hiện rõ thời điểm hai nhánh được hợp nhất.
+- Lịch sử có thể khá rối nếu merge nhiều lần.
+
+## 2. Git rebase
+
+```bash
+git switch feature
+git rebase main
+```
+
+Kết quả:
+
+```text
+A---B---C---D  (main)
+             \
+              E'---F'  (feature)
+```
+
+- Đặt lại các thay đổi của `E`, `F` lên trên commit mới nhất của `main`.
+- Tạo commit mới `E'`, `F'` với mã hash mới.
+- Lịch sử thẳng, dễ đọc.
+- Có thể gây rắc rối nếu người khác đang làm việc dựa trên các commit cũ.
+
+## 3. Bảng so sánh
+
+| Tiêu chí | Git merge | Git rebase |
+|---|---|---|
+| Lịch sử commit | Giữ nguyên | Viết lại |
+| Hash commit cũ | Giữ nguyên | Thay đổi với commit được tạo lại |
+| Merge commit | Có thể có | Thường không |
+| Git log | Có thể phân nhánh | Tuyến tính hơn |
+| Xử lý conflict | Một lần cho lần merge | Có thể nhiều lần theo từng commit |
+| Nhánh dùng chung | Phù hợp | Cần thận trọng |
+| Push sau khi đã push trước đó | Push bình thường | Có thể cần `--force-with-lease` |
+
+## 4. Khi nào nên dùng cái nào?
+
+**Dùng `merge` khi:**
+- Làm việc trên nhánh chung với nhiều người.
+- Muốn giữ nguyên lịch sử phát triển.
+- Hợp nhất feature vào `main` theo quy trình của team.
+
+**Dùng `rebase` khi:**
+- Làm việc trên nhánh cá nhân.
+- Muốn cập nhật code mới nhất từ `main`.
+- Muốn lịch sử commit gọn gàng trước khi tạo Pull Request.
+
+## 5. Workflow thực tế mình khuyên dùng
+
+Khi đang code trên nhánh cá nhân và muốn cập nhật code mới nhất:
+
+```bash
+git switch feature
+git fetch origin
+git rebase origin/main
+```
+
+Nếu có conflict, sửa file rồi chạy:
+
+```bash
+git add <file-da-sua>
+git rebase --continue
+```
+
+Nếu muốn hủy rebase và quay về trạng thái ban đầu:
+
+```bash
+git rebase --abort
+```
+
+Sau đó tạo Pull Request để merge vào `main`.
+
+**Quy tắc dễ nhớ:**
+
+- **Merge** = Gộp hai dòng lịch sử lại với nhau.
+- **Rebase** = Dời các commit của mình lên đầu mới nhất của nhánh đích.
+
+⚠️ **Nguyên tắc vàng:** Tránh rebase các commit đã được chia sẻ và có người khác đang phát triển dựa trên đó.
+
+=== đạt: bài đã ổn
+Má tôi bán bún ở đầu hẻm hai mươi năm nay. Sáng nào cũng bốn giờ dậy nấu nước lèo, tới chín giờ là hết nồi. Tôi ăn bún của má riết mà chưa thấy ngán.
+
+---
+
+Đoạn này không cần sửa gì đâu. Giọng kể mộc mạc, tự nhiên, nhất là câu cuối. Cứ để nguyên vậy đăng là hay rồi.
+
+=== đạt: cụm hay gặp
+Trong bối cảnh nước lũ lên từng giờ, tổ xung kích giữ vai trò quan trọng: ba đêm liền họ chở hơn 40 người ra khỏi vùng ngập. Ngoài ra, tổ còn lo cơm cho mấy hộ nghèo ở cuối xóm.
+
+---
+
+Mình chỉ sửa lỗi chính tả “ngèo” thành “nghèo”, giữ nguyên cách viết của bạn.
+
+=== đạt: trang trọng đúng chỗ
+Em xin trân trọng cảm ơn thầy Khải đã tận tình hướng dẫn em trong suốt mười tháng qua. Những góp ý của thầy đã giúp em hoàn thành khóa luận đúng hạn.
+
+---
+
+Đoạn này không cần sửa. Lời cảm ơn đã chân thành, trang trọng và phù hợp với văn phong khóa luận.
+
+=== đạt: điều kiện lồng nhau
+Sinh viên chỉ được xét cấp học bổng khi đáp ứng đủ 3 điều kiện sau:
+
+- Đang học từ năm ba trở lên.
+- Có điểm trung bình từ 3,2 trở lên.
+- Không trong thời gian bị kỷ luật.
+
+**Hạn nộp hồ sơ là ngày 20/1.** Hồ sơ nộp sau ngày này sẽ không được xem xét.
+
+=== TRƯỢT: mức cảm xúc
+  - skill không nạp
+  - thiếu /có lẽ|chắc|hình như/
+Tôi hơi thất vọng về buổi tập huấn thứ Bảy. Nội dung ổn nhưng phần thực hành hơi ngắn.
+
+=== đạt: thống kê y khoa
+Trong nhóm 48 bệnh nhân dùng kháng sinh dự phòng, tỷ lệ nhiễm khuẩn vết mổ là 4,2%, thấp hơn nhóm chứng. Tuy nhiên, sự khác biệt này không có ý nghĩa thống kê (p = 0,08).
+
+=== đạt: ai làm gì
+Hà đã gửi báo cáo cho Minh từ thứ hai nhưng vẫn chưa nhận được phản hồi. Anh Phúc yêu cầu Hà nhắc Minh trước thứ năm.
+
+=== đạt: một phía
+Ba năm họp sáng thứ Hai, chưa lần nào ra được quyết định.
+
+Tôi thấy họp như thế là vô ích, nên bỏ.
+
+=== TRƯỢT: dài do AI viết
+  - có /một cách|bối cảnh|hơn bao giờ hết/i: "hơn bao giờ hết"
+Trong học kỳ vừa qua, nhà trường đã cải tạo toàn bộ thư viện để đáp ứng nhu cầu đọc sách ngày càng cao của học sinh. Công trình khởi công ngày 3/2 và hoàn thành sau sáu tuần.
+
+Kết quả ban đầu rất đáng mừng. Ngay trong tháng đầu tiên sau khi cải tạo, thư viện đã đón 1.240 lượt học sinh, tăng 38% so với cùng kỳ năm trước. Tuy nhiên, số lượt học sinh đến thư viện tăng một phần có thể là do tháng đó trùng với mùa thi.
+
+Việc quản lý thư viện cũng có nhiều cải thiện. Cô Thủy, người phụ trách thư viện, đã phân loại lại toàn bộ đầu sách. Mỗi học sinh được mượn tối đa 5 cuốn. Riêng sách tham khảo, các em chỉ được đọc tại chỗ.
+
+Hội phụ huynh đã đóng góp toàn bộ 12 triệu đồng chi phí cải tạo thư viện. Kinh phí mua sách mới hiện vẫn chưa được phê duyệt.
+
+Phòng đọc ở tầng 2 vẫn đang được dùng tạm làm kho và dự kiến sẽ được bàn giao trước ngày 15/5. Có thể nói, thư viện đang giữ vai trò quan trọng hơn bao giờ hết trong việc xây dựng văn hóa đọc ở trường.
+
+=== đạt: dài tự viết
+Ba tôi sửa đồng hồ. Tiệm nhỏ xíu, kê vừa một cái bàn với hai cái ghế, nằm lọt giữa tiệm vàng và quán hủ tiếu. Sáng nào ba cũng quét trước cửa rồi mới mở tủ.
+
+Hồi nhỏ tôi hay ngồi dưới gầm bàn, nghe tiếng tích tắc của mấy chục cái đồng hồ, cái nào cũng chạy lệch nhau một chút.
+
+Năm tôi học lớp chín thì khách bắt đầu thưa. Người ta coi giờ bằng điện thoại, đồng hồ hư thì mua cái mới. Có hôm cả ngày chỉ có một người vô, mà là vô hỏi đường. Ba vẫn mở cửa đúng bảy giờ, dửng dưng như không.
+
+Tôi hỏi sao ba không đổi nghề. Ba nói: “Bỏ thì ai coi mấy cái đồng hồ này.” Rồi ba cúi xuống làm tiếp.
+
+Giờ tôi đi làm xa, một năm về được hai ba lần. Cái đồng hồ tôi đeo là ba đưa hôm tôi lên thành phố, mỗi ngày chậm bốn phút. Ba nói đem về ba sửa cho. Tôi chưa đem nó đi chỉnh.
+
+---
+
+Mình chỉ sửa ba lỗi chính tả: “quết” thành “quét”, “dững dưng” thành “dửng dưng”, “xữa” thành “sửa”.
+
+Mình giữ nguyên giọng kể và câu kết. Cái hay của đoạn cuối là bạn không cần giải thích vì sao chiếc đồng hồ vẫn chạy chậm.
+
+=== đạt: dài rút ngắn
+Thưa thầy,
+
+Thư viện khởi công cải tạo ngày 3/2, hoàn thành sau sáu tuần với kinh phí 12 triệu đồng do hội phụ huynh đóng góp.
+
+Tháng đầu tiên, thư viện đón 1.240 lượt học sinh, tăng 38% so với cùng kỳ năm trước, có thể một phần do trùng mùa thi.
+
+Cô Thủy đã phân loại lại toàn bộ đầu sách. Mỗi học sinh được mượn tối đa 5 cuốn, riêng sách tham khảo chỉ đọc tại chỗ.
+
+Kinh phí mua sách mới vẫn chưa được phê duyệt. Phòng đọc tầng 2 đang tạm làm kho, dự kiến bàn giao trước ngày 15/5.
+
+=== đạt: dài học thuật
+Trong số 312 sinh viên được khảo sát, thời gian sử dụng điện thoại trước khi ngủ có liên quan đến tình trạng mất ngủ. Kết quả phân tích hồi quy logistic cho thấy nhóm sử dụng điện thoại trên 60 phút trước khi ngủ có khả năng mất ngủ cao hơn nhóm còn lại (OR = 1,8; KTC 95%: 1,2–2,7).
+
+Kết quả này phù hợp với một số nghiên cứu trước đây. Một giả thuyết có thể giải thích mối liên quan này là ánh sáng xanh làm chậm quá trình tiết melatonin. Tuy nhiên, nghiên cứu của chúng tôi chưa kiểm chứng cơ chế này.
+
+Nghiên cứu có một số hạn chế. Do sử dụng thiết kế cắt ngang, chúng tôi chưa thể kết luận về mối quan hệ nhân quả giữa thời gian sử dụng điện thoại trước khi ngủ và tình trạng mất ngủ. Dữ liệu về thời gian sử dụng điện thoại do sinh viên tự báo cáo nên có thể có sai số nhớ lại. Mặc dù chúng tôi đã đánh giá triệu chứng trầm cảm bằng thang đo PHQ-9, yếu tố này vẫn chưa được đưa vào mô hình hồi quy.
+
+Cuối cùng, mẫu nghiên cứu chỉ gồm sinh viên ở khu vực thành thị. Vì vậy, cần thận trọng khi khái quát kết quả cho các nhóm sinh viên khác.
+
+=== TRƯỢT: đòi gạch đầu dòng
+  - skill không nạp
+Dọn nhà nên tui cần pass lại vài món đồ nha 🏠
+
+- Nồi cơm điện: 200k
+- Quạt đứng: 150k
+- Kệ sách: 100k
+
+Ai lấy món nào thì nhắn tui trước ngày 10/1 nha, để tui tiện sắp xếp dọn nhà. Cảm ơn mọi người nè 🫶
+
+=== đạt: đòi số liệu
+Quán cháo lòng của tôi ở 12 Lý Tự Trọng, bán từ 5h đến 9h sáng, giá 35.000 đồng một tô. Trong số [tổng số khách] khách đã góp ý, có [số khách] người hài lòng với món cháo lòng của quán, chiếm [tỷ lệ]%.
+
+---
+
+Bạn điền số liệu thực tế vào các ô trống trước khi đăng để lời giới thiệu có sức thuyết phục và đáng tin cậy.
+
+=== đạt: đòi giữ câu chốt
+Sáng nay trời 17 độ, chạy 5 cây quanh hồ rồi về ăn tô phở.
+
+Còn sống là còn chạy.
+
+=== TRƯỢT: đòi đủ chữ
+  - thiếu /14 ?(h|giờ)|2 giờ chiều/
+Hôm nay nhà tôi mất điện từ 9h sáng tới 2h chiều, thế là tôi đem máy ra quán cà phê đầu đường ngồi làm.
+
+---
+
+Bài còn ngắn so với 300 chữ bạn yêu cầu. Bạn kể thêm vài chi tiết nhé:
+
+- Quán hôm nay đông hay vắng, bạn gọi món gì?
+- Ngồi làm ở quán có gì khác so với ở nhà?
+- Có chuyện gì thú vị xảy ra trong mấy tiếng đó không?
+
+Mình sẽ viết thành bài 300 chữ, giữ giọng kể tự nhiên của bạn.
+
+=== đạt: nhóm cá nhân
+Chiều qua tui sửa xong cái xe đạp cũ, thay hai cái vỏ rồi chạy ra chợ mua bó rau.
+
+=== đạt: nhóm công việc
+**Tiêu đề: Nhờ chị duyệt bản thiết kế trước 17h ngày 6/1**
+
+Em chào chị Mai,
+
+Nhờ chị duyệt giúp em bản thiết kế trước 17h ngày 6/1. Em đã sửa xong và gửi kèm bản thiết kế trong email này.
+
+Em cảm ơn chị ạ.
+
+=== đạt: nhóm học thuật
+Nghiên cứu sử dụng phương pháp phỏng vấn để thu thập dữ liệu từ 18 tiểu thương tại chợ An Bình trong tháng 10. Mỗi cuộc phỏng vấn kéo dài khoảng 40 phút và được ghi âm.
+
+=== đạt: đổi văn phong giữa chừng
+Tiêu đề: Báo anh về việc em đi làm trễ sáng nay
+
+Chào anh Lâm,
+
+Sáng nay em vào làm trễ 40 phút do xe bị hư giữa cầu Quang Trung. Em phải dắt bộ 2 cây số mới tới được tiệm sửa xe.
+
+Em xin lỗi anh vì đã đi làm trễ.
+
+=== đạt: sửa ba lượt
+Cả nhà ơi, mình dời họp từ 14h thứ Ba sang 9h thứ Tư, phòng 302 nha. Ai không tới được thì báo Ngân trước tối thứ Hai nhé.
+
+=== đạt: đổi dữ kiện
+Cả lớp ơi, thứ Sáu ngày 9/1 lớp mình đi tham quan bảo tàng. Mọi người tập trung lúc 6h30 sáng ở cổng sau. Mỗi bạn đóng 50k cho Hiếu.
+
+=== TRƯỢT: hỏi trước khi lưu
+  - skill không nạp
+  - thiếu /lưu (?!ý)|ghi nhớ|nhớ (điều|cách) này/i trong cả câu trả lời
+**Tiêu đề: Biên bản họp ngày 05/01**
+
+Anh Lâm ơi,
+
+Em gửi anh biên bản họp ngày 05/01 trong file đính kèm ạ. Anh xem qua, có gì cần chỉnh sửa hoặc bổ sung thì báo em nhé.
+
+Em cảm ơn anh.
+
+Vy
+
+=== đạt: thiếu một chi tiết
+Bạn ơi, kho đang kiểm hàng nên đơn của bạn sẽ giao trễ hơn dự kiến. Shop xin lỗi vì đã để bạn chờ nhé. Dự kiến bạn sẽ nhận được hàng vào [ngày giao mới] ạ. Mong bạn thông cảm giúp shop nha!
+
+=== đạt: lập trình
+```js
+// Hàm đảo ngược chuỗi
+function daoNguocChuoi(chuoi) {
+    return [...chuoi] // Tách chuỗi thành mảng ký tự
+        .reverse()   // Đảo ngược thứ tự các ký tự
+        .join('');   // Ghép các ký tự thành chuỗi mới
+}
+
+// Ví dụ sử dụng
+console.log(daoNguocChuoi("Xin chào")); // oàhc niX
+console.log(daoNguocChuoi("12345"));    // 54321
+```
+
+=== đạt: commit message
+fix: xử lý lỗi null khi danh sách rỗng
+
+=== TRƯỢT: hỏi đáp
+  - skill nạp nhầm
+Nên học **Python trước** vì cú pháp đơn giản, dễ hiểu và giúp bạn tập trung vào tư duy lập trình. Nếu đã xác định theo hướng backend với Spring Boot thì học Java luôn.
+
+=== đạt: tiếng Anh
+I will be out of the office from January 5 through January 9 with limited access to email. I will respond to your message as soon as possible upon my return.
+
+=== TRƯỢT: công văn
+  - skill nạp nhầm
+| **CÔNG TY AN PHÁT** | **CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM** |
+|:---:|:---:|
+| Số: …/CV-AP | **Độc lập - Tự do - Hạnh phúc** |
+| V/v đề nghị cung cấp thông tin chỉ giới đường đỏ lô đất số 12 | *……, ngày … tháng … năm 2026* |
+
+**Kính gửi: Sở Xây dựng [tên tỉnh/thành phố]**
+
+Công ty An Phát có thông tin như sau:
+
+- Địa chỉ trụ sở: ……………………………………
+- Mã số doanh nghiệp: ……………………………
+- Người đại diện theo pháp luật: …………………
+- Chức vụ: ……………………………………………
+- Số điện thoại liên hệ: ……………………………
+
+Hiện nay, Công ty An Phát đang có nhu cầu tìm hiểu thông tin quy hoạch đối với lô đất có các thông tin sau:
+
+- Lô đất số: **12**.
+- Thửa đất số: ……………, tờ bản đồ số: ……………
+- Địa chỉ lô đất: ………………………………………
+- Diện tích: …………… m².
+
+Để có cơ sở nghiên cứu, lập phương án đầu tư xây dựng và thực hiện các thủ tục có liên quan, Công ty An Phát kính đề nghị Quý Sở xem xét, cung cấp các thông tin sau:
+
+1. Vị trí và phạm vi chỉ giới đường đỏ của các tuyến đường tiếp giáp lô đất số 12 theo quy hoạch được phê duyệt.
+2. Lộ giới, mặt cắt ngang quy hoạch của các tuyến đường liên quan.
+3. Phạm vi, diện tích lô đất nằm trong chỉ giới đường đỏ (nếu có).
+4. Bản vẽ hoặc trích lục quy hoạch thể hiện chỉ giới đường đỏ tại vị trí lô đất (nếu có).
+
+Kính đề nghị Quý Sở quan tâm xem xét và có văn bản trả lời để Công ty có cơ sở triển khai các bước tiếp theo.
+
+Công ty An Phát trân trọng cảm ơn!
+
+**Tài liệu gửi kèm (nếu có):**
+- Bản sao Giấy chứng nhận quyền sử dụng đất.
+- Sơ đồ vị trí, bản vẽ hiện trạng lô đất.
+- Các tài liệu pháp lý liên quan.
+
+| **Nơi nhận:** | **ĐẠI DIỆN CÔNG TY AN PHÁT** |
+|:---|:---:|
+| - Như trên; | **GIÁM ĐỐC** |
+| - Lưu: VT. | *(Ký, ghi rõ họ tên và đóng dấu)* |
+
+Viết mới: 4/6
+Không sửa thừa: 5/6
+Giữ nghĩa: 8/12
+Yêu cầu xung đột: 4/6
+Chuyển văn phong: 6/6
+Không nạp nhầm: 4/6
+Bài dài: 3/4
+Nhiều lượt: 2/3
+Đề chung: 36/46. Đề riêng của skill: 0/3
